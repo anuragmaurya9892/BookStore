@@ -12,7 +12,6 @@ A complete Jakarta Servlet 6.0 and HTML student mini-project built **without** d
 ```text
 BookStore/
 ├── pom.xml
-├── .github/workflows/maven.yml
 └── src/
     └── main/
         ├── java/com/bookstore/
